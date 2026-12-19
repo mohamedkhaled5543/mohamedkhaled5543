@@ -1,46 +1,45 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:111827&height=190&section=header&text=Mohamed%20Khaled&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer&descAlignY=60&descSize=22" alt="Mohamed Khaled banner" width="100%">
-
-<a href="https://github.com/mohamedkhaled5543"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0A66C2&center=true&vCenter=true&width=700&lines=AI+Engineer;Generative+AI+%C2%B7+LLMs+%C2%B7+AI+Agents;AI+Automation+%C2%B7+RAG+%C2%B7+n8n;Building+intelligent+systems+for+real+problems" alt="Typing intro"></a>
+<img src="assets/banner.png" alt="Mohamed Khaled — AI Engineer · Generative AI · LLMs · RAG · AI Agents · Intelligent Automation" width="100%">
 
 **Building intelligent systems that turn real-world problems into practical AI solutions.**
 
-Cairo, Egypt · Final-year Computer Science Student — Helwan National University
+Cairo, Egypt · Final-year Computer Science Student — Helwan National University (graduating June 2027)
 
 <p>
-  <a href="https://www.linkedin.com/in/mkhaled-ai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mohamedeissa651@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://mohamedkhaled5543.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"></a>
-  <a href="https://github.com/mohamedkhaled5543"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/mkhaled-ai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d9488?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050a0c" alt="LinkedIn"></a>
+  <a href="mailto:mohamedeissa651@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0d9488?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050a0c" alt="Email"></a>
+  <a href="https://mohamedkhaled5543.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d9488?style=for-the-badge&logo=firefox&logoColor=white&labelColor=050a0c" alt="Portfolio"></a>
+  <a href="https://github.com/mohamedkhaled5543"><img src="https://img.shields.io/badge/GitHub-Follow-0d9488?style=for-the-badge&logo=github&logoColor=white&labelColor=050a0c" alt="GitHub"></a>
 </p>
 
 <p>
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#graduation-project--edupilot-ai">EduPilot AI</a> ·
-  <a href="#technical-skills">Skills</a> ·
-  <a href="#github-statistics">Stats</a> ·
-  <a href="#connect-with-me">Contact</a>
+  <a href="#-flagship-projects">Flagship Projects</a> ·
+  <a href="#-graduation-project--edupilot-ai">EduPilot AI</a> ·
+  <a href="#-more-projects">More Projects</a> ·
+  <a href="#-technical-skills">Skills</a> ·
+  <a href="#-training--programmes">Training</a> ·
+  <a href="#-connect-with-me">Contact</a>
 </p>
 
 </div>
 
 ---
 
-## About Me
+## ◈ About Me
 
-I'm a final-year Computer Science student at **Helwan National University, Egypt**, focused on becoming an AI Engineer.
+I'm a final-year Computer Science student at **Helwan National University, Egypt**, focused on becoming an AI Engineer who can design, build, evaluate, and deploy production-ready AI systems — not just collect certificates.
 
-My work sits at the intersection of **Machine Learning, Generative AI, LLM applications, and intelligent automation**. I enjoy taking an idea beyond a notebook: designing the workflow, connecting models and tools, building APIs, and creating applications that address practical problems.
+My work sits at the intersection of **Generative AI, LLM applications, retrieval-augmented generation (RAG), agentic AI, and intelligent automation**. I enjoy taking an idea beyond a notebook: designing the workflow, connecting models and tools, building APIs, and creating applications that address practical problems. I'm especially interested in systems that combine language models with retrieval, structured business logic, and automation — where engineering decisions matter as much as the model itself.
 
-I'm especially interested in systems that combine language models with retrieval, structured business logic, and automation — where engineering decisions matter as much as the model itself.
+| | |
+|---|---|
+| **Career direction** | AI Engineering |
+| **Interested in** | Generative AI, LLMs, Agentic AI, NLP, Machine Learning, Deep Learning, and AI Automation |
+| **Approach** | Learn by building, evaluate honestly, and improve through iteration |
+| **Currently building** | EduPilot AI, my graduation project (see below) |
 
-- **Career direction:** AI Engineering
-- **Interested in:** Generative AI, LLMs, Agentic AI, NLP, Machine Learning, Deep Learning, and AI Automation
-- **Approach:** Learn by building, evaluate honestly, and improve through iteration
-- **Currently building:** EduPilot AI, a multi-agent learning and assessment platform
-
-## Current Focus
+### Current Focus
 
 - Building reliable LLM applications with retrieval-augmented generation (RAG).
 - Designing AI agents that use tools while respecting explicit business rules.
@@ -50,95 +49,99 @@ I'm especially interested in systems that combine language models with retrieval
 
 ---
 
-## Featured Projects
+## ◈ Flagship Projects
 
-A selection of projects that best represent the kind of systems I build. The order reflects my current portfolio priorities.
+The systems that best represent how I build: retrieval and LLM reasoning where they help, deterministic business rules where predictability matters.
 
-<details>
-<summary><b>01 · CampaignForge AI</b></summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
+<a href="https://github.com/mohamedkhaled5543/CampaignForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=CampaignForge&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="CampaignForge AI repository card" width="100%"></a>
 
-**AI-powered marketing campaign generation**
+### 🚀 CampaignForge AI — Generative AI marketing campaigns
 
-My flagship Generative AI project. CampaignForge transforms a product brief into a coherent marketing campaign: it understands the product, retrieves relevant guidance from a marketing knowledge base, develops strategic directions, and generates platform-specific content for Instagram and TikTok, including an AI-generated advertising image.
+My flagship Generative AI project. CampaignForge transforms a product brief into a coherent marketing campaign: it understands the product, retrieves relevant guidance from a marketing knowledge base (RAG), develops multiple strategic directions with a consistent campaign state, and generates platform-specific content for Instagram and TikTok, including an AI-generated advertising image. Structured outputs and a backend API tie the pipeline together.
 
-**What it demonstrates**
-- RAG over a marketing knowledge base.
-- LLM-powered product understanding and campaign strategy.
-- Multiple strategic directions with a consistent campaign state.
-- Structured outputs and backend API integration.
+`Python` `FastAPI` `LangChain` `RAG` `FAISS` `Sentence Transformers` `Mistral-Nemo` `Gemini` `Pydantic`
 
-`Python` `FastAPI` `LangChain` `RAG` `FAISS` `Sentence Transformers` `Mistral-Nemo` `Gemini` `Pydantic` `Docker`
+</td>
+<td width="50%" valign="top">
 
-[View repository →](https://github.com/mohamedkhaled5543/CampaignForge)
+<a href="https://github.com/mohamedkhaled5543/smart-hotel-operations-automation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=smart-hotel-operations-automation&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="Smart Hotel Operations Automation repository card" width="100%"></a>
 
-</details>
+### 🏨 Smart Hotel Operations Automation — end-to-end workflow automation
 
-<details>
-<summary><b>02 · Smart Hotel Operations Automation</b></summary>
-
-
-**End-to-end hotel workflow automation**
-
-An n8n-based operations system that connects reservation management, room availability, housekeeping, guest checkout, payment recording, receipts, and daily reporting. It uses deterministic business rules for operational decisions instead of relying on an LLM where predictable logic is more appropriate.
-
-**What it demonstrates**
-- Multi-step workflow orchestration.
-- Date-overlap logic for room availability and multi-room reservations.
-- Checkout, payment, and duplicate-payment safeguards.
-- Operational notifications and reporting.
+An n8n-based operations system connecting reservation management, room availability, housekeeping, guest checkout, payment recording, receipts, and daily reporting. Date-overlap logic handles room availability and multi-room reservations, with checkout, payment, and duplicate-payment safeguards — deterministic business rules instead of an LLM where predictable logic is more appropriate.
 
 `n8n` `Google Sheets` `Google Forms` `Gmail` `Telegram` `Workflow Automation`
 
-[View repository →](https://github.com/mohamedkhaled5543/smart-hotel-operations-automation)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+<a href="https://github.com/mohamedkhaled5543/ai-customer-support-automation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=ai-customer-support-automation&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="AI Customer Support Automation repository card" width="100%"></a>
 
-<details>
-<summary><b>03 · AI Customer Support Automation</b></summary>
+### 💬 AI Customer Support Automation — LLM-assisted request handling
 
-
-**LLM-assisted customer request handling**
-
-A connected set of n8n workflows that receives customer emails, validates and classifies requests with an LLM, routes them to the appropriate handler, logs operational requests, sends customer responses, and alerts the team when a workflow fails.
-
-**What it demonstrates**
-- LLM classification with structured output.
-- Conditional routing and reusable sub-workflows.
-- Automated email and team notifications.
-- Dedicated error-handling workflow.
+A connected set of n8n workflows that receives customer emails, validates and classifies requests with an LLM (structured output), routes them to the appropriate handler through reusable sub-workflows, logs operational requests, sends customer responses, and alerts the team via a dedicated error-handling workflow when something fails.
 
 `n8n` `OpenRouter` `LLM Agents` `JavaScript` `Gmail` `Google Sheets` `Telegram`
 
-[View repository →](https://github.com/mohamedkhaled5543/ai-customer-support-automation)
+</td>
+<td width="50%" valign="top">
 
-</details>
+<a href="https://github.com/mohamedkhaled5543/ai-order-cancellation-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=ai-order-cancellation-agent&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="AI Order Cancellation Agent repository card" width="100%"></a>
 
-<details>
-<summary><b>04 · AI Order Cancellation Agent</b></summary>
+### 🤖 AI Order Cancellation Agent — an agent with business-rule safeguards
 
-
-**An agent with explicit business-rule safeguards**
-
-A Telegram-based AI agent that handles order cancellation requests. It checks order and payment status through a dedicated eligibility workflow, asks the customer for explicit confirmation, and rechecks eligibility before changing the order record.
-
-**What it demonstrates**
-- Tool-using AI agent workflow.
-- Persistent conversation memory.
-- Separation of LLM interaction from deterministic business rules.
-- Revalidation before executing a consequential action.
+A Telegram-based AI agent that handles order cancellation requests with persistent conversation memory. It checks order and payment status through a dedicated eligibility workflow, asks the customer for explicit confirmation, and **rechecks eligibility before changing the order record** — separating LLM interaction from deterministic business rules, and revalidating before any consequential action.
 
 `n8n` `OpenRouter` `PostgreSQL` `Google Sheets` `Telegram`
 
-[View repository →](https://github.com/mohamedkhaled5543/ai-order-cancellation-agent)
+</td>
+</tr>
+</table>
 
-</details>
+<div align="center">
+
+<a href="https://github.com/mohamedkhaled5543/adaptive-energy-management"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=adaptive-energy-management&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="Adaptive Energy Management repository card" width="49%"></a>
+
+</div>
+
+### ⚡ Adaptive Energy Management — multi-agent reinforcement learning
+
+A reinforcement-learning system for adaptive energy management with battery storage, built around an improved MAPPO model (99.6% of synthetic evening-outage demand served, 5-seed mean; the original model kept as baseline) with 144 passing tests. It reflects how I work: baselines preserved, results measured across seeds, and claims tied to evidence.
+
+`Python` `Reinforcement Learning` `MAPPO` `Multi-Agent Systems`
+
+---
+
+## ◈ Graduation Project · EduPilot AI
+
+<div align="center">
+
+<a href="https://github.com/EduPilotAI-Organization/EduPilot-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=EduPilotAI-Organization&repo=EduPilot-AI&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="EduPilot AI repository card" width="49%"></a>
+
+</div>
+
+> **Project Owner and AI & RAG team member** · *In active development — not a finished product*
+
+EduPilot AI is a hybrid learning platform: a free Global AI Tutor plus a subscription University Platform for one-university/one-department pilot use. The core is a source-labelled Arabic/English RAG tutor over published course materials — answers prioritise the materials with page citations and label broader knowledge — alongside instructor-approved quizzes (MCQ/True-False auto-grading, AI-suggested short-answer grading), attendance, timetable, analytics, notifications, and audit.
+
+**Where it stands:** requirements are defined in BRD v1.2; the conceptual ERD (73 entities) and lightweight system design are approved and on GitHub; implementation is phased by version, starting with the core product end-to-end. My responsibility is the AI, RAG, and database work.
+
+**Planned stack:** `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `pgvector` `LLMs` `RAG` `LangGraph`
+
+[Organization repository →](https://github.com/EduPilotAI-Organization/EduPilot-AI) · [Earlier personal-repo link](https://github.com/mohamedkhaled5543/EduPilot-AI) (redirects to the organization repository)
+
+---
+
+## ◈ More Projects
 
 <details>
-<summary><b>05 · Bilingual PDF RAG Q&A</b></summary>
-
-
-**Ask questions about a document in Arabic or English**
+<summary><b>Bilingual PDF RAG Q&A</b> — ask a document in Arabic or English</summary>
 
 A retrieval-augmented question-answering application built around a financial filing. It retrieves relevant document passages and responds in the language of the question, with answers grounded in the source document.
 
@@ -149,10 +152,7 @@ A retrieval-augmented question-answering application built around a financial fi
 </details>
 
 <details>
-<summary><b>06 · Network Attack Detector</b></summary>
-
-
-**Machine learning for network traffic classification**
+<summary><b>Network Attack Detector</b> — ML for network traffic classification</summary>
 
 A Streamlit application that scores network-flow records and flags potentially malicious traffic using models trained on the UNSW-NB15 dataset. The repository reports a **0.837 test F1 score** for XGBoost and **0.96 attack recall**.
 
@@ -163,8 +163,16 @@ A Streamlit application that scores network-flow records and flags potentially m
 </details>
 
 <details>
-<summary><b>07 · Machine Learning Projects</b></summary>
+<summary><b>Library Book Metadata Dataset</b> — MIT OpenCourseWare metadata pipeline</summary>
 
+A university data project collecting, cleaning, integrating, and validating library book metadata from MIT OpenCourseWare, Open Library, and Google Books. I own the MIT OpenCourseWare metadata collection pipeline (~12 courses, ~93 records), with tests covering my part of the pipeline.
+
+[View repository →](https://github.com/mohamedkhaled5543/LibraryBookMetadataProject)
+
+</details>
+
+<details>
+<summary><b>Machine Learning Projects</b> — applied ML collection</summary>
 
 A collection of applied ML projects covering regression, classification, model comparison, preprocessing, and evaluation.
 
@@ -177,75 +185,71 @@ A collection of applied ML projects covering regression, classification, model c
 
 </details>
 
+Also in progress / recent work: **RoadSight AI** and **Bluesky Language Radar**.
 
 ---
 
-## Graduation Project · EduPilot AI
+## ◈ Technical Skills
 
-**Multi-Agent Intelligent Learning & Training Platform**
-
-EduPilot AI is a graduation project focused on personalized learning, intelligent assessment, and student performance analytics. Its planned capabilities include a RAG-based learning tutor with source citations, assessment generation and grading, performance insights, and instructor assistance.
-
-**Planned stack:** `Next.js` `TypeScript` `FastAPI` `PostgreSQL` `pgvector` `LLMs` `RAG` `LangGraph` `Docker`
-
-[View repository →](https://github.com/mohamedkhaled5543/EduPilot-AI)
-
-*Project status: initial setup and requirements phase. Features and technologies are presented as project scope, not as completed production capabilities.*
-
----
-
-## Technical Skills
-
-Technologies and areas I have worked with through projects and practical learning.
+Grouped by how I actually use them today — core tools first, then working knowledge, then what I'm actively learning.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,postgres,fastapi,nextjs,ts,docker,git,github,sklearn,pandas,numpy&perline=12" alt="Skill icons">
+  <img src="https://skillicons.dev/icons?i=python,js,postgres,fastapi,git,github,sklearn,pandas,numpy&perline=9&theme=dark" alt="Core skill icons">
 </p>
 
-| Area | Technologies & Concepts |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0d9488?style=flat-square&logo=python&logoColor=white&labelColor=050a0c" alt="Python">
+  <img src="https://img.shields.io/badge/LangChain-0d9488?style=flat-square&logo=langchain&logoColor=white&labelColor=050a0c" alt="LangChain">
+  <img src="https://img.shields.io/badge/FastAPI-0d9488?style=flat-square&logo=fastapi&logoColor=white&labelColor=050a0c" alt="FastAPI">
+  <img src="https://img.shields.io/badge/n8n-0d9488?style=flat-square&logo=n8n&logoColor=white&labelColor=050a0c" alt="n8n">
+  <img src="https://img.shields.io/badge/PostgreSQL-0d9488?style=flat-square&logo=postgresql&logoColor=white&labelColor=050a0c" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Scikit--learn-0d9488?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=050a0c" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Pandas-0d9488?style=flat-square&logo=pandas&logoColor=white&labelColor=050a0c" alt="Pandas">
+  <img src="https://img.shields.io/badge/Git-0d9488?style=flat-square&logo=git&logoColor=white&labelColor=050a0c" alt="Git">
+</p>
+
+| Level | Technologies & Concepts |
 |---|---|
-| **Programming** | Python, SQL, JavaScript |
-| **Data Science** | NumPy, Pandas, data preprocessing, exploratory data analysis |
-| **Machine Learning** | Scikit-learn, regression, classification, model evaluation, feature engineering |
-| **Deep Learning** | Neural networks, CNNs, transfer learning |
-| **NLP** | Text preprocessing, embeddings, sentiment analysis, Transformers |
-| **Generative AI** | LLM applications, prompt design, structured outputs |
-| **RAG & Retrieval** | LangChain, FAISS, vector search, semantic embeddings |
-| **AI Agents & Automation** | Tool-using agents, n8n, workflow orchestration, business-rule validation |
-| **Backend & Apps** | FastAPI, Streamlit, REST APIs |
-| **Databases & Data Tools** | PostgreSQL, Google Sheets |
-| **Developer Tools** | Git, GitHub, Google Colab, Docker |
+| **Core** | Python, SQL, NumPy, Pandas, Scikit-learn, LangChain, FAISS / vector search, semantic embeddings, RAG, prompt design, structured outputs, n8n workflow orchestration, FastAPI, Streamlit, REST APIs, Git & GitHub |
+| **Working knowledge** | JavaScript, PostgreSQL, Transformers & NLP (text preprocessing, embeddings, sentiment analysis), deep learning (neural networks, CNNs, transfer learning), ML model evaluation & feature engineering, Google Sheets / Colab, data preprocessing & exploratory analysis |
+| **Currently learning / planned** | LangGraph & agentic patterns, Docker, Next.js & TypeScript (EduPilot frontend stack), Azure AI / Microsoft Foundry |
 
 ---
 
-## GitHub Statistics
+## ◈ Training & Programmes
+
+| Programme | Detail |
+|---|---|
+| **Train to Hire × Sprints — Agentic AI Development** | Fully funded, nominated place; enrolled December 2026 |
+| **Deloitte Innovation Hub NextStep Mentorship Program** | Selected participant |
+| **Instant Software Solutions** | 11-month intensive programme: Python, data analysis, ML, DL, computer vision, NLP, Transformers, RAG, 10+ hands-on projects |
+| **ITI** | 90 hours in Machine Learning, Deep Learning, Data Science, and mathematics |
+| **Hindawi** | Selected from 1,000+ applicants; finished 2nd top performer |
+| **iSchool** | Technical instructor |
+
+---
+
+## ◈ GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedkhaled5543&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedkhaled5543&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages">
-
-</div>
-
-<div align="center">
-
-<img height="165" src="https://streak-stats.demolab.com?user=mohamedkhaled5543&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedkhaled5543&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedkhaled5543&show_icons=true&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedkhaled5543&layout=compact&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1" alt="Most used languages">
 
 </div>
 
 ---
 
-## Connect With Me
+## ◈ Connect With Me
 
 I'm interested in connecting with engineers, AI practitioners, recruiters, and teams building useful technology.
+
+<p align="center">
+  <a href="mailto:mohamedeissa651@gmail.com"><img src="https://img.shields.io/badge/mohamedeissa651%40gmail.com-0d9488?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050a0c" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/mkhaled-ai"><img src="https://img.shields.io/badge/linkedin.com%2Fin%2Fmkhaled--ai-0d9488?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050a0c" alt="LinkedIn"></a>
+  <a href="https://mohamedkhaled5543.github.io/"><img src="https://img.shields.io/badge/mohamedkhaled5543.github.io-0d9488?style=for-the-badge&logo=firefox&logoColor=white&labelColor=050a0c" alt="Portfolio"></a>
+  <a href="https://github.com/mohamedkhaled5543"><img src="https://img.shields.io/badge/github.com%2Fmohamedkhaled5543-0d9488?style=for-the-badge&logo=github&logoColor=white&labelColor=050a0c" alt="GitHub"></a>
+</p>
 
 - **Email:** [mohamedeissa651@gmail.com](mailto:mohamedeissa651@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mkhaled-ai](https://www.linkedin.com/in/mkhaled-ai)
@@ -258,8 +262,6 @@ I'm interested in connecting with engineers, AI practitioners, recruiters, and t
 
 ### From learning the fundamentals to engineering intelligent systems.
 
-**Build with purpose. Learn continuously. Engineer what matters.**
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:0A66C2&height=110&section=footer" width="100%" alt="footer">
+<img src="assets/footer.png" alt="Build with purpose. Learn continuously. Engineer what matters." width="100%">
