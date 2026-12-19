@@ -17,6 +17,7 @@ Cairo, Egypt · Final-year Computer Science Student — Helwan National Universi
   <a href="#-flagship-projects">Flagship Projects</a> ·
   <a href="#-graduation-project--edupilot-ai">EduPilot AI</a> ·
   <a href="#-more-projects">More Projects</a> ·
+  <a href="#-machine-learning--nlp-project-library">ML & NLP Library</a> ·
   <a href="#-technical-skills">Skills</a> ·
   <a href="#-training--programmes">Training</a> ·
   <a href="#-connect-with-me">Contact</a>
@@ -46,6 +47,15 @@ My work sits at the intersection of **Generative AI, LLM applications, retrieval
 - Developing practical automation workflows with n8n.
 - Strengthening ML, NLP, and deep learning foundations.
 - Turning AI prototypes into usable applications and backend services.
+
+### Explore by Domain
+
+| Generative AI & RAG | AI Agents & Automation | Machine Learning | NLP |
+|---|---|---|---|
+| [CampaignForge AI](https://github.com/mohamedkhaled5543/CampaignForge) | [AI Order Cancellation Agent](https://github.com/mohamedkhaled5543/ai-order-cancellation-agent) | [Open the ML collection ↓](#-machine-learning--nlp-project-library) | [Open the NLP collection ↓](#-machine-learning--nlp-project-library) |
+| [Bilingual PDF RAG Q&A](https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa) | [Smart Hotel Operations](https://github.com/mohamedkhaled5543/smart-hotel-operations-automation) | 10 projects with live repo cards | 5 projects with live repo cards |
+| [EduPilot AI](#-graduation-project--edupilot-ai) | [AI Customer Support](https://github.com/mohamedkhaled5543/ai-customer-support-automation) | Regression · Classification · RL | RAG · Sentiment · Fake News |
+
 
 ---
 
@@ -186,6 +196,185 @@ A collection of applied ML projects covering regression, classification, model c
 </details>
 
 Also in progress / recent work: **RoadSight AI** and **Bluesky Language Radar**.
+
+---
+
+## ◈ Machine Learning & NLP Project Library
+
+Every ML and NLP project in one place. Open a section and pick any project — each card links straight to its repository.
+
+<details>
+<summary><b>🧠 Machine Learning Projects (10)</b> — click to open the full ML collection</summary>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/network-attack-detector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=network-attack-detector&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="network-attack-detector repository card" width="100%"></a>
+
+**[Network Attack Detector](https://github.com/mohamedkhaled5543/network-attack-detector)** — ML intrusion detection on UNSW-NB15 with a live Streamlit app; XGBoost at 0.837 test F1 and 0.96 attack recall.
+
+`Python` `XGBoost` `Scikit-learn` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/student-score-regression"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=student-score-regression&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="student-score-regression repository card" width="100%"></a>
+
+**[Student Math Score Regression](https://github.com/mohamedkhaled5543/student-score-regression)** — Regression model comparison (Linear, Ridge, SVR, Random Forest) with preprocessing and tuning.
+
+`Python` `Scikit-learn` `Regression`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/loan-default-predictor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=loan-default-predictor&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="loan-default-predictor repository card" width="100%"></a>
+
+**[Loan Default Predictor](https://github.com/mohamedkhaled5543/loan-default-predictor)** — Calibrated decision-tree risk prediction (96.5% accuracy) with a Plotly Streamlit dashboard.
+
+`Python` `Decision Trees` `Plotly` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/energy-consumption-predictor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=energy-consumption-predictor&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="energy-consumption-predictor repository card" width="100%"></a>
+
+**[Energy Consumption Predictor](https://github.com/mohamedkhaled5543/energy-consumption-predictor)** — Sklearn Linear Regression benchmarked against a from-scratch gradient descent implementation.
+
+`Python` `Linear Regression` `Gradient Descent`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/car_price_model"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=car_price_model&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="car_price_model repository card" width="100%"></a>
+
+**[Car Price Model](https://github.com/mohamedkhaled5543/car_price_model)** — Used-car price prediction on 8K+ CarDekho listings; Random Forest R² 0.92 with a Streamlit app.
+
+`Python` `Random Forest` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/car-price-predictor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=car-price-predictor&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="car-price-predictor repository card" width="100%"></a>
+
+**[Car Price Predictor](https://github.com/mohamedkhaled5543/car-price-predictor)** — Streamlit prediction app serving a bundled model, scaler and encoder with joblib.
+
+`Python` `Joblib` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/intern-ml"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=intern-ml&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="intern-ml repository card" width="100%"></a>
+
+**[Intern ML — Search Ranking](https://github.com/mohamedkhaled5543/intern-ml)** — Applied search ranking and discoverability notebooks on anonymized search data (FlyRank ML internship).
+
+`Python` `Machine Learning` `Search Ranking`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/adaptive-energy-management"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=adaptive-energy-management&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="adaptive-energy-management repository card" width="100%"></a>
+
+**[Adaptive Energy Management](https://github.com/mohamedkhaled5543/adaptive-energy-management)** — Multi-agent reinforcement learning (improved MAPPO) for battery storage and outage resilience.
+
+`Python` `Reinforcement Learning` `MAPPO`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/Fake-News-Detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=Fake-News-Detection&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="Fake-News-Detection repository card" width="100%"></a>
+
+**[Fake News Detection](https://github.com/mohamedkhaled5543/Fake-News-Detection)** — TF-IDF + ML classification of news articles as real or fake.
+
+`Python` `TF-IDF` `NLTK` `Scikit-learn`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/sentiment-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=sentiment-api&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="sentiment-api repository card" width="100%"></a>
+
+**[Sentiment API](https://github.com/mohamedkhaled5543/sentiment-api)** — TF-IDF + Logistic Regression sentiment analysis (90% accuracy) served as a FastAPI service.
+
+`Python` `FastAPI` `TF-IDF` `NLP`
+
+</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>🗣️ NLP Projects (5)</b> — click to open the full NLP collection</summary>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=bilingual-rag-pdf-qa&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="bilingual-rag-pdf-qa repository card" width="100%"></a>
+
+**[Bilingual PDF RAG Q&A](https://github.com/mohamedkhaled5543/bilingual-rag-pdf-qa)** — Ask a PDF in Arabic or English; multilingual embeddings + FAISS retrieval with cited sources.
+
+`Python` `RAG` `FAISS` `Mistral-7B`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/sentiment-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=sentiment-api&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="sentiment-api repository card" width="100%"></a>
+
+**[Sentiment API](https://github.com/mohamedkhaled5543/sentiment-api)** — Sentiment analysis API (TF-IDF + Logistic Regression, 90% accuracy) with a Streamlit front end.
+
+`Python` `FastAPI` `NLP` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/Fake-News-Detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=Fake-News-Detection&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="Fake-News-Detection repository card" width="100%"></a>
+
+**[Fake News Detection](https://github.com/mohamedkhaled5543/Fake-News-Detection)** — NLP pipeline classifying news as real or fake with TF-IDF, NLTK and Scikit-learn.
+
+`Python` `NLTK` `TF-IDF` `Scikit-learn`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/CampaignForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=CampaignForge&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="CampaignForge repository card" width="100%"></a>
+
+**[CampaignForge AI](https://github.com/mohamedkhaled5543/CampaignForge)** — LLM + RAG marketing campaign generation with structured outputs and platform-specific content.
+
+`Python` `LangChain` `RAG` `LLMs`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/mohamedkhaled5543/ai-customer-support-automation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedkhaled5543&repo=ai-customer-support-automation&bg_color=050a0c&border_color=134e4a&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf" alt="ai-customer-support-automation repository card" width="100%"></a>
+
+**[AI Customer Support Automation](https://github.com/mohamedkhaled5543/ai-customer-support-automation)** — LLM classification and routing of customer emails with structured outputs and error alerts.
+
+`n8n` `LLM Agents` `Structured Output`
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+
+</details>
+
 
 ---
 
