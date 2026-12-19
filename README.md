@@ -409,12 +409,10 @@ Grouped by how I actually use them today — core tools first, then working know
 
 | Programme | Detail |
 |---|---|
-| **Train to Hire × Sprints — Agentic AI Development** | Fully funded, nominated place; enrolled December 2026 |
-| **Deloitte Innovation Hub NextStep Mentorship Program** | Selected participant |
+| **Train to Hire × Sprints — Agentic AI Development** | nominated place; enrolled December 2026 |
 | **Instant Software Solutions** | 11-month intensive programme: Python, data analysis, ML, DL, computer vision, NLP, Transformers, RAG, 10+ hands-on projects |
 | **ITI** | 90 hours in Machine Learning, Deep Learning, Data Science, and mathematics |
-| **Hindawi** | Selected from 1,000+ applicants; finished 2nd top performer |
-| **iSchool** | Technical instructor |
+| **Tips Hindawi** | Selected from 1,000+ applicants; finished 2nd top performer |
 
 ---
 
